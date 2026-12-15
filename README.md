@@ -1,5 +1,3 @@
-# Projekt: Budowa modelu pod analizę transakcji e-commerce (dane syntetyczne)
-
 ## O projekcie
 Ćwiczenie w PostgreSQL polegające na sprawdzeniu surowych danych transakcyjnych e-commerce (ok. 150 tys. wierszy), ich uporządkowaniu i zbudowaniu na tej podstawie modelu gwiazdy. 
 
